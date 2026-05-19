@@ -1,0 +1,14 @@
+name: dermaxai
+channels: [pytorch, conda-forge]
+dependencies:
+  - python=3.10
+  - pytorch>=2.2
+  - cudatoolkit=11.8
+  - scikit-learn>=1.4
+  - pandas>=2.1
+  - numpy>=1.26
+  - matplotlib>=3.8
+  - seaborn>=0.13
+  - tqdm
+  - pyyaml
+  - pip
